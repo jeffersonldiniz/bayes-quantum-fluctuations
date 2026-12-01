@@ -43,7 +43,7 @@ bayes-quantum-fluctuations/
 ## Installation
 
 ```bash
-git clone [https://github.com/jeffersonldiniz/bayes-quantum-fluctuations.git](https://github.com/jeffersonldiniz/bayes-quantum-fluctuations.git)
+git clone https://github.com/jeffersonldiniz/bayes-quantum-fluctuations.git
 cd bayes-quantum-fluctuations
 pip install -r requirements.txt
 ```
