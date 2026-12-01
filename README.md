@@ -8,8 +8,8 @@ A Python framework based on **QuTiP** for simulating quantum Bayesian trajectory
 
 Standard two-point measurement (TPM) protocols project the initial state onto the energy eigenbasis, erasing initial quantum coherence. Building on the Bayesian quantum network formalism introduced by [Rodrigues & Lutz (2024)](https://doi.org/10.1038/s42005-024-01548-2), this package resolves stochastic thermodynamic observables along full multi-index trajectories:
 
-- **Closed quantum systems** ($\gamma = (i, m, j, n)$): Samples the initial density-matrix eigenstate $|i\rangle$, projects onto initial energy $|E_m^0\rangle$, tracks unitary transitions $|i\rangle \xrightarrow{U} |j\rangle$, and projects onto final energy $|E_n^f\rangle$.
-- **Open quantum systems** ($\gamma = (i, m, \mu, j, n, \nu)$): Incorporates thermal bath eigenstates $|\mu\rangle \to |\nu\rangle$ under global system-reservoir unitaries $U_{SR}$ for arbitrary system/bath dimensions (qubits, qutrits, and multi-partite registers).
+- **Closed quantum systems** ($`\gamma = (i, m, j, n)`$): Samples the initial density-matrix eigenstate $|i\rangle$, projects onto initial energy $|E_m^0\rangle$, tracks unitary transitions $|i\rangle \xrightarrow{U} |j\rangle$, and projects onto final energy $|E_n^f\rangle$.
+- **Open quantum systems** ($`\gamma = (i, m, \mu, j, n, \nu)`$): Incorporates thermal bath eigenstates $|\mu\rangle \to |\nu\rangle$ under global system-reservoir unitaries $U_{SR}$ for arbitrary system/bath dimensions (qubits, qutrits, and multi-partite registers).
 
 Along each trajectory $\gamma$, the nonequilibrium free energy difference $\Delta f_{\mathrm{neq}}(\gamma)$ decomposes into equilibrium free energy $\Delta F_{\mathrm{eq}}$, stochastic coherence $C_\gamma$, and stochastic athermality $A_\gamma$:
 
